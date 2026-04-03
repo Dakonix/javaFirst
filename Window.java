@@ -1,0 +1,63 @@
+import javax.swing.*;
+import java.awt.*;
+
+public class Window extends JFrame{
+    JPanel mainPanel = new JPanel();
+    Window() {
+        setSize(500, 700);
+        setLocation(100, 100);
+        setTitle("Pizzeria");
+        setDefaultCloseOperation(EXIT_ON_CLOSE);
+        mainPanel.setLayout(new GridLayout(5, 1));
+        JPanel p = new JPanel();
+        p.setLayout(new GridLayout(2, 3));
+        JLabel l = new JLabel("Dane zamawiającego: ");
+        p.add(l);
+        JTextField tf = new JTextField();
+        p.add(tf);
+        JButton b = new JButton("wyczyść");
+        p.add(b);
+        JLabel l1 = new JLabel("Pizza: ");
+        p.add(l1);
+        String[] list = {"Vegetariana", "Margherita", "Serowa"};
+        JComboBox cb = new JComboBox(list);
+        p.add(cb);
+        JButton b1 = new JButton("wyczyść");
+        p.add(b1);
+        mainPanel.add(p);
+        JPanel p1 = new JPanel();
+        p1.setLayout(new GridLayout(2, 3));
+        JRadioButton rb = new JRadioButton("zwykły spód");
+        p1.add(rb);
+        JCheckBox c = new JCheckBox("Dodatkowy ser");
+        p1.add(c);
+        JTextField tf1 = new JTextField();
+        p1.add(tf1);
+        JRadioButton rb1 = new JRadioButton("ultracienki spód");
+        p1.add(rb1);
+        JCheckBox c1 = new JCheckBox("Sos");
+        p1.add(c1);
+        JTextField tf2 = new JTextField();
+        p1.add(tf2);
+        JRadioButton rb2 = new JRadioButton("gruby spód");
+        p1.add(rb2);
+        JCheckBox c2 = new JCheckBox("Napoje chłodzące");
+        p1.add(c2);
+        JTextField tf3 = new JTextField();
+        p1.add(tf3);
+        JRadioButton rb3 = new JRadioButton("specjalny podwójnie gruby spód");
+        p1.add(rb3);
+        mainPanel.add(p1);
+        JButton p2 = new JButton("Dodaj do zamówienia");
+        mainPanel.add(p2);
+        JTextArea p3 = new JTextArea();
+        mainPanel.add(p3);
+        JPanel p4 = new JPanel();
+        JButton b3 = new JButton("OK");
+        p4.add(b3);
+        JButton b4 = new JButton("Anuluj");
+        p4.add(b4);
+        mainPanel.add(p4);
+        add(mainPanel);
+    }
+}
